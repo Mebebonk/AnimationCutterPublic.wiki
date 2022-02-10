@@ -3,6 +3,7 @@
 * outPath - path to folder with all cut animations
 
 ## Example
+
 ``` json
 {
     "isRelative": true,
