@@ -1,5 +1,10 @@
 Welcome to the AnimationCutter wiki!
 
+[Animation Sequence Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Animation-Sequence-Settings)  
+[Files Generation Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Files-Generation-Settings)  
+[Frames Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Frames-Settings)  
+[Out Path Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Out-Paths-Settings)
+
 ## Example
 
 ``` json
