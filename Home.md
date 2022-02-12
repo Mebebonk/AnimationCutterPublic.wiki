@@ -7,6 +7,8 @@ Welcome to the AnimationCutter wiki!
 
 ## Example
 
+[Video demonstration](https://youtu.be/Hvr3xj-st0w)
+
 ``` json
 {
   "step": 5,
