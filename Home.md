@@ -1,5 +1,13 @@
 Welcome to the AnimationCutter wiki!
 
+To use animation cutter you will need:
+* Animation sequence
+* JSON settings preset file
+
+Right click on the animation sequence you want to cut, then select existing JSON file to use with.
+
+All settings for JSON you can find here:
+
 [Animation Sequence Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Animation-Sequence-Settings)  
 [Files Generation Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Files-Generation-Settings)  
 [Frames Settings](https://github.com/LazyPanda07/AnimationCutterPublic/wiki/Frames-Settings)  
