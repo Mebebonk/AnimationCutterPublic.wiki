@@ -15,7 +15,7 @@ All settings for JSON you can find here:
 
 ## Example
 
-[Video demonstration](https://youtu.be/Hvr3xj-st0w)
+[Video demonstration](https://youtu.be/Kjjeju0Yl9Q)
 
 ``` json
 {
