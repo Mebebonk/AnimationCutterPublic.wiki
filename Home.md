@@ -19,24 +19,25 @@ All settings for JSON you can find here:
 
 ``` json
 {
-  "step": 5,
-  "animationLength": 2,
-  "isRelative": true,
-  "outPath": "WeaponAnimations",
-  "animationType": "meshSpace",
-  "basePoseType": "animationFrame",
-  "generationType": "postfixes",
-  "postfixes": [
-    "First",
-    "Second",
-    "Third",
-    "Fourth",
-    "Fifth",
-    "Sixth",
-    "Seventh",
-    "Eighth",
-    "Ninth"
-  ]
+    "step": 5,
+    "animationLength": 2,
+    "threshold": 40
+    "isRelative": true,
+    "outPath": "WeaponAnimations",
+    "animationType": "meshSpace",
+    "basePoseType": "animationFrame",
+    "generationType": "postfixes",
+    "postfixes": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth",
+      "Fifth",
+      "Sixth",
+      "Seventh",
+      "Eighth",
+      "Ninth"
+    ]
 }
 
 ```
