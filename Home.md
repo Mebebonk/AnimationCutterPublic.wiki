@@ -1,5 +1,7 @@
 Welcome to the AnimationCutter wiki!
 
+[Json generator](https://github.com/Mebebonk/AnimationCutterSettingsGenerator).
+
 To use animation cutter you will need:
 * Animation sequence
 * JSON settings preset file
